@@ -1,0 +1,11 @@
+listing_id,room_type,district,accommodates,monthly_priced,price,predicted,ratio
+927247540730989276,Private room,North,1,0,200.0,550.0,0.36
+819181013728160807,Entire home/apt,North,1,0,259.2,697.0,0.37
+957111442593456528,Entire home/apt,Islands,2,0,383.91,971.0,0.4
+1754859273596382532,Private room,Wan Chai,3,0,760.0,1920.0,0.4
+1546079130971426505,Shared room,Wan Chai,1,1,73.06,178.0,0.41
+32883903,Private room,Tuen Mun,1,0,4686.0,761.0,6.16
+1618617272968830216,Private room,Islands,2,0,5600.0,661.0,8.47
+17507902,Private room,Central & Western,1,0,5938.1,533.0,11.14
+1451224091665997060,Private room,Yau Tsim Mong,1,0,6500.0,449.0,14.49
+1390398414225500565,Private room,Yau Tsim Mong,1,1,6177.375,284.0,21.76

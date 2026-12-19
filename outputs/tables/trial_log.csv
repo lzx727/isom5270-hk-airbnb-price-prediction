@@ -1,0 +1,24 @@
+#,technique,trial,features,params,cv_rmse,cv_sd
+1,Benchmark,Mean of log(price),60,,0.8621127107370474,0.02235986780614
+2,Benchmark,Median by room type × regime,0,,0.5762679805833054,0.02313794505402339
+3,Linear regression,"OLS, all features",60,,0.42142674446772865,0.013563234162248285
+4,Linear regression,"OLS, features without log transform",60,,0.4282663957159557,0.013160236043698868
+5,Linear regression,OLS + interaction terms,64,,0.42135111582148993,0.012347702950005774
+6,Ridge,"Ridge, alpha tuned",64,alpha=3.16,0.4209597989548869,0.01240344315078536
+7,Lasso,"Lasso, alpha tuned",64,alpha=0.000464,0.42058473302760824,0.012474233018086906
+8,Feature selection,Filter: SelectKBest with F-test + OLS,64,k=64,0.42135111582148993,0.012347702950005774
+9,Feature selection,Wrapper: RFE + OLS,64,n_features_to_select=64,0.42135111582148993,0.012347702950005774
+10,Feature selection,Embedded: Lasso-selected features + OLS,64,,0.42104945441671016,0.012521697673400214
+11,Decision tree,"Tree, default, fully grown",60,,0.505900769770661,0.01969872597147506
+12,Decision tree,"Tree, max_depth & min_samples_leaf tuned",60,"max_depth=16, min_samples_leaf=20",0.43125308359268094,0.020840388037747435
+13,kNN,"kNN, default, k=5, all features",60,,0.3939642143513792,0.01347612720735797
+14,kNN,"kNN, k=5, features without standardisation",60,,0.4086989670710569,0.0180769105243022
+15,kNN,"kNN, k & weights tuned",60,"n_neighbors=7, weights=distance",0.3859740402203461,0.013686021437584154
+16,kNN,"kNN + filter selection, k_features & k tuned",60,"n_neighbors=7, k=40",0.38510754843704686,0.0096110913414217
+17,Random forest,"Bagging, 300 trees, max_features=1.0",60,,0.3418468888206818,0.015752590447550792
+18,Random forest,"Random forest, default, 100 trees, sqrt features",60,,0.3441767316910834,0.014959743556917647
+19,Random forest,"Random forest, tuned",60,"max_features=0.5, min_samples_leaf=1",0.3365119945515745,0.015426974598431613
+20,AdaBoost,"AdaBoost, default, 50 trees of depth 3",60,,0.4995276098058986,0.01596912635336126
+21,AdaBoost,"AdaBoost, tuned",60,"max_depth=20, learning_rate=1, n_estimators=300",0.33472493903204026,0.016812361707974895
+22,Neural network,"MLP, default, one hidden layer of 100",60,,0.40948471003209475,0.014356296815708543
+23,Neural network,"MLP, tuned",60,"alpha=1, hidden_layer_sizes=(128, 64), learning_rate_init=0.001",0.3749600260668603,0.012533920028711133

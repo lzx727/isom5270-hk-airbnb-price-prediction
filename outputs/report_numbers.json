@@ -1,0 +1,1063 @@
+{
+ "raw_rows": 6614,
+ "raw_cols": 90,
+ "raw_dtypes": {
+  "float64": 38,
+  "str": 28,
+  "int64": 24
+ },
+ "price_missing_raw": 1011,
+ "recovery_check": {
+  "n": 185,
+  "within_1hkd": 182,
+  "share": 0.9837837837837838,
+  "max_rel_diff": 0.07139763345141167
+ },
+ "quote_other_format": 214,
+ "no_quote": 797,
+ "price_recovered": 173,
+ "no_price_removed": 838,
+ "removed_carried_over": 787,
+ "priced_rows": 5776,
+ "monthly_share": 0.4627770083102493,
+ "median_price_monthly": 210.27310344827586,
+ "median_price_short": 726.0,
+ "dropped_by_group": {
+  "Identifiers and URLs": 10,
+  "Scrape metadata": 3,
+  "More than 95% missing": 15,
+  "Free text": 3,
+  "Leakage": 8,
+  "Quote fields": 6,
+  "Redundant variants": 17
+ },
+ "dropped_cols": 62,
+ "kept_cols": 28,
+ "property_type_levels": 64,
+ "property_base_levels": 35,
+ "amenity_strings": 853,
+ "review_score_corr": {
+  "review_scores_accuracy": 0.87,
+  "review_scores_cleanliness": 0.85,
+  "review_scores_checkin": 0.79,
+  "review_scores_communication": 0.78,
+  "review_scores_location": 0.68,
+  "review_scores_value": 0.88
+ },
+ "n_num": 17,
+ "n_bin": 20,
+ "n_cat": 4,
+ "n_features": 41,
+ "desc": {
+  "price": {
+   "min": 0.73,
+   "max": 150100.0,
+   "mean": 824.707,
+   "median": 464.935,
+   "skewness": 39.95,
+   "missing %": 0.0
+  },
+  "accommodates": {
+   "min": 1.0,
+   "max": 16.0,
+   "mean": 2.601,
+   "median": 2.0,
+   "skewness": 2.838,
+   "missing %": 0.0
+  },
+  "bedrooms": {
+   "min": 0.0,
+   "max": 14.0,
+   "mean": 1.16,
+   "median": 1.0,
+   "skewness": 3.256,
+   "missing %": 0.329
+  },
+  "beds": {
+   "min": 1.0,
+   "max": 20.0,
+   "mean": 1.677,
+   "median": 1.0,
+   "skewness": 3.623,
+   "missing %": 2.043
+  },
+  "bathrooms": {
+   "min": 0.0,
+   "max": 10.0,
+   "mean": 1.113,
+   "median": 1.0,
+   "skewness": 6.246,
+   "missing %": 0.364
+  },
+  "minimum_nights": {
+   "min": 1.0,
+   "max": 365.0,
+   "mean": 17.364,
+   "median": 5.0,
+   "skewness": 6.959,
+   "missing %": 0.329
+  },
+  "amenities_count": {
+   "min": 0.0,
+   "max": 76.0,
+   "mean": 17.4,
+   "median": 14.0,
+   "skewness": 1.11,
+   "missing %": 0.0
+  },
+  "calculated_host_listings_count": {
+   "min": 1.0,
+   "max": 344.0,
+   "mean": 96.393,
+   "median": 22.0,
+   "skewness": 1.05,
+   "missing %": 0.0
+  },
+  "host_years": {
+   "min": 0.0,
+   "max": 15.667,
+   "mean": 7.78,
+   "median": 9.167,
+   "skewness": -0.262,
+   "missing %": 0.0
+  },
+  "number_of_reviews": {
+   "min": 0.0,
+   "max": 626.0,
+   "mean": 19.108,
+   "median": 1.0,
+   "skewness": 4.989,
+   "missing %": 0.0
+  },
+  "number_of_reviews_ltm": {
+   "min": 0.0,
+   "max": 96.0,
+   "mean": 4.538,
+   "median": 0.0,
+   "skewness": 3.529,
+   "missing %": 0.0
+  },
+  "reviews_per_month": {
+   "min": 0.0,
+   "max": 8.33,
+   "mean": 0.467,
+   "median": 0.03,
+   "skewness": 3.302,
+   "missing %": 0.0
+  },
+  "review_scores_rating": {
+   "min": 1.0,
+   "max": 5.0,
+   "mean": 4.489,
+   "median": 4.7,
+   "skewness": -2.8,
+   "missing %": 45.62
+  },
+  "review_scores_location": {
+   "min": 1.0,
+   "max": 5.0,
+   "mean": 4.727,
+   "median": 4.88,
+   "skewness": -4.101,
+   "missing %": 45.62
+  },
+  "latitude": {
+   "min": 22.2,
+   "max": 22.533,
+   "mean": 22.298,
+   "median": 22.297,
+   "skewness": 2.367,
+   "missing %": 0.0
+  },
+  "longitude": {
+   "min": 113.856,
+   "max": 114.309,
+   "mean": 114.165,
+   "median": 114.172,
+   "skewness": -3.211,
+   "missing %": 0.0
+  },
+  "dist_central_km": {
+   "min": 0.063,
+   "max": 31.181,
+   "mean": 4.089,
+   "median": 2.936,
+   "skewness": 3.237,
+   "missing %": 0.0
+  },
+  "dist_tst_km": {
+   "min": 0.012,
+   "max": 32.838,
+   "mean": 3.402,
+   "median": 2.382,
+   "skewness": 3.3,
+   "missing %": 0.0
+  }
+ },
+ "share_identity_verified": 0.9835526315789473,
+ "share_profile_pic": 0.9643351800554016,
+ "no_review_share": 0.45619806094182824,
+ "host_location_unknown": 0.35630193905817176,
+ "price_skew_log": 0.555038866840197,
+ "room_regime": {
+  "Entire home/apt": {
+   "size_monthly": 686.0,
+   "size_short stay": 1326.0,
+   "median_monthly": 652.985,
+   "median_short stay": 1145.2,
+   "ratio_short / monthly": 1.7537922004333943
+  },
+  "Hotel room": {
+   "size_monthly": null,
+   "size_short stay": 14.0,
+   "median_monthly": null,
+   "median_short stay": 580.0,
+   "ratio_short / monthly": null
+  },
+  "Private room": {
+   "size_monthly": 1965.0,
+   "size_short stay": 1690.0,
+   "median_monthly": 177.04,
+   "median_short stay": 546.0,
+   "ratio_short / monthly": 3.0840488025305017
+  },
+  "Shared room": {
+   "size_monthly": 22.0,
+   "size_short stay": 73.0,
+   "median_monthly": 196.71,
+   "median_short stay": 282.0,
+   "ratio_short / monthly": 1.4335824309897818
+  }
+ },
+ "district": {
+  "Yau Tsim Mong": {
+   "listings": 2426,
+   "median_price": 480.0,
+   "share_entire": 0.28,
+   "share_monthly": 0.304
+  },
+  "Wan Chai": {
+   "listings": 1179,
+   "median_price": 361.75,
+   "share_entire": 0.344,
+   "share_monthly": 0.652
+  },
+  "Central & Western": {
+   "listings": 963,
+   "median_price": 580.0,
+   "share_entire": 0.474,
+   "share_monthly": 0.565
+  },
+  "Islands": {
+   "listings": 239,
+   "median_price": 879.0,
+   "share_entire": 0.657,
+   "share_monthly": 0.188
+  },
+  "Eastern": {
+   "listings": 238,
+   "median_price": 233.24,
+   "share_entire": 0.349,
+   "share_monthly": 0.748
+  },
+  "Kowloon City": {
+   "listings": 181,
+   "median_price": 272.29,
+   "share_entire": 0.26,
+   "share_monthly": 0.68
+  },
+  "Sham Shui Po": {
+   "listings": 162,
+   "median_price": 233.588,
+   "share_entire": 0.29,
+   "share_monthly": 0.691
+  },
+  "Southern": {
+   "listings": 121,
+   "median_price": 178.296,
+   "share_entire": 0.256,
+   "share_monthly": 0.777
+  },
+  "Sai Kung": {
+   "listings": 85,
+   "median_price": 458.79,
+   "share_entire": 0.271,
+   "share_monthly": 0.247
+  },
+  "Sha Tin": {
+   "listings": 37,
+   "median_price": 568.57,
+   "share_entire": 0.351,
+   "share_monthly": 0.324
+  },
+  "Tai Po": {
+   "listings": 30,
+   "median_price": 579.0,
+   "share_entire": 0.433,
+   "share_monthly": 0.267
+  },
+  "Yuen Long": {
+   "listings": 30,
+   "median_price": 630.0,
+   "share_entire": 0.4,
+   "share_monthly": 0.467
+  },
+  "North": {
+   "listings": 21,
+   "median_price": 690.0,
+   "share_entire": 0.429,
+   "share_monthly": 0.048
+  },
+  "Kwun Tong": {
+   "listings": 17,
+   "median_price": 649.72,
+   "share_entire": 0.529,
+   "share_monthly": 0.235
+  },
+  "Tuen Mun": {
+   "listings": 16,
+   "median_price": 1139.425,
+   "share_entire": 0.438,
+   "share_monthly": 0.125
+  },
+  "Tsuen Wan": {
+   "listings": 12,
+   "median_price": 828.0,
+   "share_entire": 0.583,
+   "share_monthly": 0.083
+  },
+  "Wong Tai Sin": {
+   "listings": 12,
+   "median_price": 530.305,
+   "share_entire": 0.5,
+   "share_monthly": 0.5
+  },
+  "Kwai Tsing": {
+   "listings": 7,
+   "median_price": 937.0,
+   "share_entire": 0.857,
+   "share_monthly": 0.143
+  }
+ },
+ "top3_district_share": 0.7908587257617729,
+ "share_private_room": 0.6327908587257618,
+ "share_rental_unit": 0.7351108033240997,
+ "districts_under_30": 6,
+ "property_levels_under_30": 25,
+ "corr_with_log_price": {
+  "calculated_host_listings_count": -0.64,
+  "monthly_priced": -0.58,
+  "bath_shared": -0.36,
+  "minimum_nights": -0.28,
+  "host_years": -0.22,
+  "longitude": -0.15,
+  "host_has_profile_pic": -0.08,
+  "host_identity_verified": -0.06,
+  "am_kitchen": -0.05,
+  "latitude": 0.03,
+  "am_washer": 0.06,
+  "am_elevator": 0.09,
+  "dist_central_km": 0.12,
+  "review_scores_location": 0.12,
+  "number_of_reviews": 0.13,
+  "dist_tst_km": 0.13,
+  "am_private_entrance": 0.15,
+  "bathrooms": 0.15,
+  "number_of_reviews_ltm": 0.15,
+  "host_is_superhost": 0.2,
+  "am_pool": 0.21,
+  "review_scores_rating": 0.21,
+  "am_dryer": 0.21,
+  "am_gym": 0.21,
+  "am_view": 0.21,
+  "am_parking": 0.21,
+  "am_bathtub": 0.22,
+  "reviews_per_month": 0.22,
+  "am_balcony": 0.22,
+  "bedrooms": 0.27,
+  "am_self_checkin": 0.27,
+  "am_workspace": 0.36,
+  "beds": 0.37,
+  "has_reviews": 0.38,
+  "am_tv": 0.41,
+  "amenities_count": 0.52,
+  "accommodates": 0.56
+ },
+ "top_feature_pairs": {
+  "dist_tst_km & dist_central_km": 0.94,
+  "reviews_per_month & number_of_reviews_ltm": 0.84,
+  "beds & accommodates": 0.69,
+  "review_scores_location & review_scores_rating": 0.68
+ },
+ "host_table": {
+  "1": {
+   "listings": 727,
+   "median_price": 1075.0,
+   "share_monthly": 0.186,
+   "share_private": 0.231
+  },
+  "2-10": {
+   "listings": 1354,
+   "median_price": 650.0,
+   "share_monthly": 0.191,
+   "share_private": 0.551
+  },
+  "11-100": {
+   "listings": 1779,
+   "median_price": 535.3,
+   "share_monthly": 0.297,
+   "share_private": 0.675
+  },
+  ">100": {
+   "listings": 1916,
+   "median_price": 176.07,
+   "share_monthly": 0.914,
+   "share_private": 0.804
+  }
+ },
+ "train_split": 4620,
+ "test_split": 1156,
+ "target_bounds_hkd": [
+  26.404033114518676,
+  7653.2551510422145
+ ],
+ "outliers_train": 19,
+ "outliers_test": 7,
+ "train_rows": 4601,
+ "test_rows": 1149,
+ "in_scope_share": 0.9954986149584487,
+ "imputed": {
+  "bedrooms": {
+   "missing_pct_train": 0.3,
+   "median": 1.0
+  },
+  "beds": {
+   "missing_pct_train": 2.0,
+   "median": 1.0
+  },
+  "bathrooms": {
+   "missing_pct_train": 0.4,
+   "median": 1.0
+  },
+  "minimum_nights": {
+   "missing_pct_train": 0.3,
+   "median": 5.0
+  },
+  "review_scores_rating": {
+   "missing_pct_train": 45.7,
+   "median": 4.7
+  },
+  "review_scores_location": {
+   "missing_pct_train": 45.7,
+   "median": 4.88
+  }
+ },
+ "caps": {
+  "accommodates": 10.0,
+  "bedrooms": 5.0,
+  "beds": 8.0,
+  "bathrooms": 3.0,
+  "minimum_nights": 180.0,
+  "amenities_count": 57.0,
+  "calculated_host_listings_count": 344.0,
+  "number_of_reviews": 262.0,
+  "number_of_reviews_ltm": 57.0,
+  "reviews_per_month": 4.62
+ },
+ "max_share_capped": 0.009997826559443599,
+ "iqr_flag_share": {
+  "accommodates": 0.055,
+  "bedrooms": 0.288,
+  "beds": 0.083,
+  "bathrooms": 0.144,
+  "minimum_nights": 0.016,
+  "amenities_count": 0.019,
+  "calculated_host_listings_count": 0.0,
+  "number_of_reviews": 0.155,
+  "number_of_reviews_ltm": 0.155,
+  "reviews_per_month": 0.128
+ },
+ "log_cols": [
+  "accommodates",
+  "bedrooms",
+  "beds",
+  "bathrooms",
+  "minimum_nights",
+  "amenities_count",
+  "calculated_host_listings_count",
+  "number_of_reviews",
+  "number_of_reviews_ltm",
+  "reviews_per_month",
+  "dist_central_km",
+  "dist_tst_km"
+ ],
+ "merged_levels": {
+  "room_type": 1,
+  "property_base": 27,
+  "district": 8,
+  "host_location_group": 0
+ },
+ "reference_levels": {
+  "room_type": "Private room",
+  "property_base": "rental unit",
+  "district": "Yau Tsim Mong",
+  "host_location_group": "Hong Kong"
+ },
+ "n_dummies": 23,
+ "n_model_features": 60,
+ "max_abs_smd": 0.09375267274139114,
+ "ols_effects": {
+  "accommodates": 23.4,
+  "bedrooms": 5.2,
+  "beds": -0.4,
+  "bathrooms": 2.6,
+  "minimum_nights": -12.2,
+  "amenities_count": 12.0,
+  "calculated_host_listings_count": -15.4,
+  "host_years": 2.0,
+  "number_of_reviews": -1.4,
+  "number_of_reviews_ltm": -8.0,
+  "reviews_per_month": -3.2,
+  "review_scores_rating": 2.1,
+  "review_scores_location": 1.0,
+  "latitude": 5.9,
+  "longitude": 0.5,
+  "dist_central_km": 0.9,
+  "dist_tst_km": -11.0,
+  "monthly_priced": -25.1,
+  "bath_shared": -9.4,
+  "host_is_superhost": 1.2,
+  "host_identity_verified": 5.6,
+  "host_has_profile_pic": 10.6,
+  "has_reviews": 5.8,
+  "am_kitchen": 1.8,
+  "am_washer": -3.7,
+  "am_dryer": -0.5,
+  "am_tv": 14.6,
+  "am_elevator": -3.6,
+  "am_workspace": 14.0,
+  "am_self_checkin": -0.1,
+  "am_private_entrance": -0.1,
+  "am_view": 1.6,
+  "am_pool": 25.0,
+  "am_gym": 17.6,
+  "am_parking": 15.3,
+  "am_balcony": 8.9,
+  "am_bathtub": 10.0,
+  "room_type_Entire home/apt": 44.2,
+  "room_type_Shared room": -28.0,
+  "room_type_Other": -15.0,
+  "property_base_serviced apartment": 23.1,
+  "property_base_hotel": 49.4,
+  "property_base_condo": 0.4,
+  "property_base_Other": 6.1,
+  "property_base_guesthouse": -8.7,
+  "property_base_hostel": 14.5,
+  "property_base_home": 21.4,
+  "property_base_kezhan": -27.6,
+  "district_Wan Chai": 38.8,
+  "district_Central & Western": 51.1,
+  "district_Eastern": 30.9,
+  "district_Islands": 51.7,
+  "district_Kowloon City": 6.4,
+  "district_Sham Shui Po": 1.1,
+  "district_Other": 9.5,
+  "district_Southern": 63.4,
+  "district_Sai Kung": -3.7,
+  "district_Sha Tin": 2.9,
+  "host_location_group_Unknown": 8.6,
+  "host_location_group_Outside Hong Kong": 2.8
+ },
+ "interaction_effects": {
+  "room_type_Entire home/apt x monthly": 0.136,
+  "room_type_Shared room x monthly": -0.088,
+  "room_type_Other x monthly": 0.0,
+  "entire_home x dist_central": -0.015
+ },
+ "lasso_alpha": 0.00046415888336127773,
+ "lasso_zero": 8,
+ "lasso_zero_features": [
+  "am_dryer",
+  "am_self_checkin",
+  "am_private_entrance",
+  "room_type_Other",
+  "property_base_condo",
+  "district_Sha Tin",
+  "room_type_Shared room x monthly",
+  "room_type_Other x monthly"
+ ],
+ "ridge_alpha": 3.1622776601683795,
+ "fs_curve": {
+  "10": {
+   "filter": 0.4691,
+   "wrapper (RFE)": 0.483
+  },
+  "20": {
+   "filter": 0.4508,
+   "wrapper (RFE)": 0.4434
+  },
+  "30": {
+   "filter": 0.4397,
+   "wrapper (RFE)": 0.4301
+  },
+  "40": {
+   "filter": 0.4344,
+   "wrapper (RFE)": 0.4223
+  },
+  "50": {
+   "filter": 0.428,
+   "wrapper (RFE)": 0.4215
+  },
+  "64": {
+   "filter": 0.4214,
+   "wrapper (RFE)": 0.4214
+  }
+ },
+ "tree_default_train_rmse": 0.008254759375224999,
+ "tree_best_train_rmse": 0.36289658394378554,
+ "depth_curve": {
+  "2": {
+   "train": 0.5673,
+   "cv": 0.5737
+  },
+  "4": {
+   "train": 0.479,
+   "cv": 0.4912
+  },
+  "6": {
+   "train": 0.4264,
+   "cv": 0.4565
+  },
+  "8": {
+   "train": 0.3893,
+   "cv": 0.4405
+  },
+  "10": {
+   "train": 0.3711,
+   "cv": 0.4336
+  },
+  "12": {
+   "train": 0.3655,
+   "cv": 0.4321
+  },
+  "14": {
+   "train": 0.3635,
+   "cv": 0.4316
+  },
+  "16": {
+   "train": 0.3629,
+   "cv": 0.4313
+  },
+  "18": {
+   "train": 0.3627,
+   "cv": 0.4313
+  },
+  "20": {
+   "train": 0.3627,
+   "cv": 0.4313
+  }
+ },
+ "knn_curve": {
+  "3": 0.399,
+  "5": 0.3861,
+  "7": 0.386,
+  "10": 0.3891,
+  "15": 0.394,
+  "20": 0.3999,
+  "30": 0.4112,
+  "50": 0.4248
+ },
+ "rf_n_trees": {
+  "50": 0.339076128618399,
+  "100": 0.3371176681699536,
+  "300": 0.3365119945515745,
+  "500": 0.336767766193356
+ },
+ "rf_curve": {
+  "0.2": {
+   "1": 0.338,
+   "2": 0.343,
+   "5": 0.3585
+  },
+  "0.33": {
+   "1": 0.3365,
+   "2": 0.3394,
+   "5": 0.353
+  },
+  "0.5": {
+   "1": 0.3365,
+   "2": 0.3399,
+   "5": 0.3506
+  },
+  "1.0": {
+   "1": 0.3418,
+   "2": 0.3432,
+   "5": 0.3521
+  }
+ },
+ "mlp_curve": {
+  "0.01": {
+   "(128, 64)": 0.4099,
+   "(32,)": 0.4259,
+   "(64, 32)": 0.4093,
+   "(64,)": 0.4117
+  },
+  "0.1": {
+   "(128, 64)": 0.4004,
+   "(32,)": 0.4124,
+   "(64, 32)": 0.4,
+   "(64,)": 0.3899
+  },
+  "1.0": {
+   "(128, 64)": 0.375,
+   "(32,)": 0.3962,
+   "(64, 32)": 0.3763,
+   "(64,)": 0.3883
+  },
+  "3.0": {
+   "(128, 64)": 0.3895,
+   "(32,)": 0.4152,
+   "(64, 32)": 0.3913,
+   "(64,)": 0.4036
+  },
+  "10.0": {
+   "(128, 64)": 0.4276,
+   "(32,)": 0.4313,
+   "(64, 32)": 0.4252,
+   "(64,)": 0.4288
+  }
+ },
+ "trials": {
+  "1": {
+   "technique": "Benchmark",
+   "trial": "Mean of log(price)",
+   "features": 60,
+   "params": "",
+   "cv_rmse": 0.8621,
+   "cv_sd": 0.0224
+  },
+  "2": {
+   "technique": "Benchmark",
+   "trial": "Median by room type \u00d7 regime",
+   "features": 0,
+   "params": "",
+   "cv_rmse": 0.5763,
+   "cv_sd": 0.0231
+  },
+  "3": {
+   "technique": "Linear regression",
+   "trial": "OLS, all features",
+   "features": 60,
+   "params": "",
+   "cv_rmse": 0.4214,
+   "cv_sd": 0.0136
+  },
+  "4": {
+   "technique": "Linear regression",
+   "trial": "OLS, features without log transform",
+   "features": 60,
+   "params": "",
+   "cv_rmse": 0.4283,
+   "cv_sd": 0.0132
+  },
+  "5": {
+   "technique": "Linear regression",
+   "trial": "OLS + interaction terms",
+   "features": 64,
+   "params": "",
+   "cv_rmse": 0.4214,
+   "cv_sd": 0.0123
+  },
+  "6": {
+   "technique": "Ridge",
+   "trial": "Ridge, alpha tuned",
+   "features": 64,
+   "params": "alpha=3.16",
+   "cv_rmse": 0.421,
+   "cv_sd": 0.0124
+  },
+  "7": {
+   "technique": "Lasso",
+   "trial": "Lasso, alpha tuned",
+   "features": 64,
+   "params": "alpha=0.000464",
+   "cv_rmse": 0.4206,
+   "cv_sd": 0.0125
+  },
+  "8": {
+   "technique": "Feature selection",
+   "trial": "Filter: SelectKBest with F-test + OLS",
+   "features": 64,
+   "params": "k=64",
+   "cv_rmse": 0.4214,
+   "cv_sd": 0.0123
+  },
+  "9": {
+   "technique": "Feature selection",
+   "trial": "Wrapper: RFE + OLS",
+   "features": 64,
+   "params": "n_features_to_select=64",
+   "cv_rmse": 0.4214,
+   "cv_sd": 0.0123
+  },
+  "10": {
+   "technique": "Feature selection",
+   "trial": "Embedded: Lasso-selected features + OLS",
+   "features": 64,
+   "params": "",
+   "cv_rmse": 0.421,
+   "cv_sd": 0.0125
+  },
+  "11": {
+   "technique": "Decision tree",
+   "trial": "Tree, default, fully grown",
+   "features": 60,
+   "params": "",
+   "cv_rmse": 0.5059,
+   "cv_sd": 0.0197
+  },
+  "12": {
+   "technique": "Decision tree",
+   "trial": "Tree, max_depth & min_samples_leaf tuned",
+   "features": 60,
+   "params": "max_depth=16, min_samples_leaf=20",
+   "cv_rmse": 0.4313,
+   "cv_sd": 0.0208
+  },
+  "13": {
+   "technique": "kNN",
+   "trial": "kNN, default, k=5, all features",
+   "features": 60,
+   "params": "",
+   "cv_rmse": 0.394,
+   "cv_sd": 0.0135
+  },
+  "14": {
+   "technique": "kNN",
+   "trial": "kNN, k=5, features without standardisation",
+   "features": 60,
+   "params": "",
+   "cv_rmse": 0.4087,
+   "cv_sd": 0.0181
+  },
+  "15": {
+   "technique": "kNN",
+   "trial": "kNN, k & weights tuned",
+   "features": 60,
+   "params": "n_neighbors=7, weights=distance",
+   "cv_rmse": 0.386,
+   "cv_sd": 0.0137
+  },
+  "16": {
+   "technique": "kNN",
+   "trial": "kNN + filter selection, k_features & k tuned",
+   "features": 60,
+   "params": "n_neighbors=7, k=40",
+   "cv_rmse": 0.3851,
+   "cv_sd": 0.0096
+  },
+  "17": {
+   "technique": "Random forest",
+   "trial": "Bagging, 300 trees, max_features=1.0",
+   "features": 60,
+   "params": "",
+   "cv_rmse": 0.3418,
+   "cv_sd": 0.0158
+  },
+  "18": {
+   "technique": "Random forest",
+   "trial": "Random forest, default, 100 trees, sqrt features",
+   "features": 60,
+   "params": "",
+   "cv_rmse": 0.3442,
+   "cv_sd": 0.015
+  },
+  "19": {
+   "technique": "Random forest",
+   "trial": "Random forest, tuned",
+   "features": 60,
+   "params": "max_features=0.5, min_samples_leaf=1",
+   "cv_rmse": 0.3365,
+   "cv_sd": 0.0154
+  },
+  "20": {
+   "technique": "AdaBoost",
+   "trial": "AdaBoost, default, 50 trees of depth 3",
+   "features": 60,
+   "params": "",
+   "cv_rmse": 0.4995,
+   "cv_sd": 0.016
+  },
+  "21": {
+   "technique": "AdaBoost",
+   "trial": "AdaBoost, tuned",
+   "features": 60,
+   "params": "max_depth=20, learning_rate=1, n_estimators=300",
+   "cv_rmse": 0.3347,
+   "cv_sd": 0.0168
+  },
+  "22": {
+   "technique": "Neural network",
+   "trial": "MLP, default, one hidden layer of 100",
+   "features": 60,
+   "params": "",
+   "cv_rmse": 0.4095,
+   "cv_sd": 0.0144
+  },
+  "23": {
+   "technique": "Neural network",
+   "trial": "MLP, tuned",
+   "features": 60,
+   "params": "alpha=1, hidden_layer_sizes=(128, 64), learning_rate_init=0.001",
+   "cv_rmse": 0.375,
+   "cv_sd": 0.0125
+  }
+ },
+ "final_model": "AdaBoost",
+ "comparison": {
+  "AdaBoost": {
+   "cv_rmse": 0.3347,
+   "cv_sd": 0.0168,
+   "test_rmse": 0.3449,
+   "test_r2": 0.8426,
+   "test_mae_hkd": 209.5748,
+   "test_mape_%": 21.1701
+  },
+  "Random forest": {
+   "cv_rmse": 0.3365,
+   "cv_sd": 0.0154,
+   "test_rmse": 0.3467,
+   "test_r2": 0.8409,
+   "test_mae_hkd": 215.6662,
+   "test_mape_%": 21.3414
+  },
+  "Neural network": {
+   "cv_rmse": 0.375,
+   "cv_sd": 0.0125,
+   "test_rmse": 0.3939,
+   "test_r2": 0.7947,
+   "test_mae_hkd": 249.8543,
+   "test_mape_%": 27.0297
+  },
+  "kNN": {
+   "cv_rmse": 0.3851,
+   "cv_sd": 0.0096,
+   "test_rmse": 0.4107,
+   "test_r2": 0.7768,
+   "test_mae_hkd": 244.99,
+   "test_mape_%": 25.4432
+  },
+  "Lasso": {
+   "cv_rmse": 0.4206,
+   "cv_sd": 0.0125,
+   "test_rmse": 0.444,
+   "test_r2": 0.7391,
+   "test_mae_hkd": 280.887,
+   "test_mape_%": 32.6768
+  },
+  "Ridge": {
+   "cv_rmse": 0.421,
+   "cv_sd": 0.0124,
+   "test_rmse": 0.4437,
+   "test_r2": 0.7394,
+   "test_mae_hkd": 281.2942,
+   "test_mape_%": 32.7852
+  },
+  "Linear regression": {
+   "cv_rmse": 0.4214,
+   "cv_sd": 0.0123,
+   "test_rmse": 0.4437,
+   "test_r2": 0.7395,
+   "test_mae_hkd": 281.5824,
+   "test_mape_%": 32.8922
+  },
+  "Decision tree": {
+   "cv_rmse": 0.4313,
+   "cv_sd": 0.0208,
+   "test_rmse": 0.4473,
+   "test_r2": 0.7353,
+   "test_mae_hkd": 279.4919,
+   "test_mape_%": 29.3613
+  },
+  "Benchmark, mean": {
+   "cv_rmse": 0.8621,
+   "cv_sd": 0.0224,
+   "test_rmse": 0.8693,
+   "test_r2": -0.0,
+   "test_mae_hkd": 483.4418,
+   "test_mape_%": 82.2204
+  }
+ },
+ "segments": {
+  "room_type | Private room": {
+   "n": 724,
+   "rmse": 0.337,
+   "mape": 19.053
+  },
+  "room_type | Entire home/apt": {
+   "n": 404,
+   "rmse": 0.356,
+   "mape": 24.297
+  },
+  "regime | monthly": {
+   "n": 534,
+   "rmse": 0.27,
+   "mape": 16.642
+  },
+  "regime | short stay": {
+   "n": 615,
+   "rmse": 0.399,
+   "mape": 25.101
+  },
+  "district | Sham Shui Po": {
+   "n": 38,
+   "rmse": 0.223,
+   "mape": 17.011
+  },
+  "district | Eastern": {
+   "n": 43,
+   "rmse": 0.276,
+   "mape": 20.303
+  },
+  "district | Kowloon City": {
+   "n": 36,
+   "rmse": 0.278,
+   "mape": 18.208
+  },
+  "district | Wan Chai": {
+   "n": 238,
+   "rmse": 0.299,
+   "mape": 18.996
+  },
+  "district | Yau Tsim Mong": {
+   "n": 485,
+   "rmse": 0.339,
+   "mape": 20.362
+  },
+  "district | Central & Western": {
+   "n": 185,
+   "rmse": 0.344,
+   "mape": 20.772
+  },
+  "district | Islands": {
+   "n": 63,
+   "rmse": 0.489,
+   "mape": 29.353
+  }
+ },
+ "share_within_25pct": 0.7119234116623151,
+ "share_over_50pct_above": 0.08006962576153177,
+ "share_over_33pct_below": 0.06353350739773717,
+ "perm_importance_top": {
+  "accommodates": 0.1218,
+  "room_type_Entire home/apt": 0.0809,
+  "minimum_nights": 0.0775,
+  "calculated_host_listings_count": 0.0696,
+  "am_tv": 0.0288,
+  "amenities_count": 0.0272,
+  "dist_central_km": 0.02,
+  "monthly_priced": 0.0176,
+  "host_years": 0.0169,
+  "latitude": 0.0169
+ }
+}
